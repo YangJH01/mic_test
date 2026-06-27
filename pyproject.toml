@@ -1,0 +1,17 @@
+# sounddevice mic provider의 패키지 정보와 런타임 의존성을 정의한다.
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mic-provider"
+version = "0.1.0"
+description = "Realtime microphone audio provider foundation."
+requires-python = ">=3.10"
+dependencies = [
+    "sounddevice>=0.4.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
